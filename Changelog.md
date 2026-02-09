@@ -1,2 +1,2 @@
-## 12/2024
-Orbit Alpha v2.3 - Build uploaded to [wiploww.itch.io/orbit](https://wiploww.itch.io/orbit)
+## Alpha v2.3
+**13/12/24** - Build uploaded to [wiploww.itch.io/orbit](https://wiploww.itch.io/orbit)
