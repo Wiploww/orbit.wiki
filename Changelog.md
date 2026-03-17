@@ -1,3 +1,9 @@
+## Beta-v3.1
+**3/16/26**
+- Added Space Cubes
+- Added two new levels
+- Build uploaded to [wiploww.itch.io/orbit](https://wiploww.itch.io/orbit)
+
 ## Beta-v3.0
 **2/14/26**
 - Sun now follows the mouse instead of being controlled by arrow keys
