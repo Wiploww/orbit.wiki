@@ -10,13 +10,16 @@
 
 ## v1.1.0
 **4/16/26**
-- Space cubes are now highlighted instead of using the space slider
-- Space cube animated tutorial has been added
-- The hint text has been entirely removed
-- Locking the sun now occurs automatically when moving a cube
-- The ability to lock the sun with the spacebar has been removed
-- New levels have been added
-- Build uploaded to [wiploww.itch.io/orbit](https://wiploww.itch.io/orbit)
+<details>
+<summary>v1.0.0 changes (current)</summary>
+<ul><li>Space cubes are now highlighted instead of using the space slider</li>
+<li>Space cube animated tutorial has been added</li>
+<li>The hint text has been entirely removed</li>
+<li>Sun is now automatically locked when moving a cube<\li>
+<li>The ability to lock the sun with the spacebar has been removed<\li>
+<li>New levels have been added<\li>
+<li>Build uploaded to [wiploww.itch.io/orbit](https://wiploww.itch.io/orbit)<\li></ul>
+</details>
 
 # Beta Version
 ## Beta-v3.1.0
