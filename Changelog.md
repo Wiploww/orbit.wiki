@@ -18,7 +18,7 @@
 <li>Sun is now automatically locked when moving a cube<\li>
 <li>The ability to lock the sun with the spacebar has been removed<\li>
 <li>New levels have been added<\li>
-<li>Build uploaded to [wiploww.itch.io/orbit](https://wiploww.itch.io/orbit)<\li></ul>
+<li>Build uploaded to https://wiploww.itch.io/orbit<\li></ul>
 </details>
 
 # Beta Version
