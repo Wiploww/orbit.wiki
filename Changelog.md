@@ -15,7 +15,7 @@
 ## v1.1
 **4/16/26**
 <details>
-<summary>v1.0.0 changes (current)</summary>
+<summary>v1.0.0 changes</summary>
 <ul><li>Space cubes are now highlighted instead of using the space slider</li>
 <li>Space cube animated tutorial has been added</li>
 <li>The hint text has been entirely removed</li>
@@ -26,18 +26,30 @@
 </details>
 
 # Beta Version
-## Beta-v3.1.0
+## Beta-v3.1
 **3/16/26**
-- Added Space Cubes
-- Added two new levels
-- Build uploaded to [wiploww.itch.io/orbit](https://wiploww.itch.io/orbit)
+<details>
+<summary>Beta-v3.1.0 changes</summary>
+<ul><li>Space cubes have been aadded</li>
+<li>Two new levels have been added</li>
+<li>Build uploaded to https://wiploww.itch.io/orbit</li>
+</ul>
+</details>
 
-## Beta-v3.0.0
+## Beta-v3.0
 **2/14/26**
-- Sun now follows the mouse instead of being controlled by arrow keys
-- Title screen adjusted to match the new control scheme
-- Hint text updated for clarity and readability
+<details>
+<summary>Beta-v3.0.0 changes</summary>
+<ul><li>Sun now follows the mouse instead of being controlled by arrow keys</li>
+<li>Title screen has been adjusted to match the new control scheme</li>
+<li>Hint text updated for clarity and readability</li>
+</ul>
+</details>
 
-## Beta-v2.3.0
+## Beta-v2.3
 **12/13/24**
-- Build uploaded to [wiploww.itch.io/orbit](https://wiploww.itch.io/orbit)
+<details>
+<summary>Beta-v2.3.0 changes</summary>
+<ul><li>Build uploaded to https://wiploww.itch.io/orbit</li>
+</ul>
+</details>
