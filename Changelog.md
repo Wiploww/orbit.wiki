@@ -1,14 +1,18 @@
 # Versions
-## v1.1.0 (current)
+## v2.0 (current)
 **4/23/26**
-- Cube lights have been updated to more clearly show when their conditions are met
-- Locking the sun automatically when moving a cube has been removed
-- The ability to lock the sun with RMB has been added
-- The colors of the white and yellow cubes have been switched for intuitive clarity
-- New levels have been added
-- Build uploaded to [wiploww.itch.io/orbit](https://wiploww.itch.io/orbit)
+<details>
+<summary>v2.0 changes (current)</summary>
+<ul><li>Cube lights have been updated to more clearly show when their conditions are met</li>
+<li>Locking the sun automatically when moving a cube has been removed</li>
+<li>The ability to lock the sun with RMB has been added</li>
+<li>Sun locking animated tutorial has been added<\li>
+<li>The colors of the white and yellow cubes have been switched for intuitive clarity<\li>
+<li>New levels have been added<\li>
+<li>Build uploaded to https://wiploww.itch.io/orbit<\li></ul>
+</details>
 
-## v1.1.0
+## v1.1
 **4/16/26**
 <details>
 <summary>v1.0.0 changes (current)</summary>
