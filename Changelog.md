@@ -12,7 +12,7 @@
 <li>Build uploaded to https://wiploww.itch.io/orbit</ul>
 </details>
 
-## v1.1
+## v1.0
 **4/16/26**
 <details>
 <summary>v1.0.0 changes</summary>
